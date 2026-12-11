@@ -1,0 +1,451 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry Ketuuuu ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg,#ffe1eb,#fff4f7,#f8d2e2);
+    color: #994265;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 65px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    font-size: clamp(38px,7vw,65px);
+    margin: 20px;
+}
+
+h2 {
+    font-size: 34px;
+    margin-bottom: 22px;
+}
+
+p {
+    font-size: 19px;
+    line-height: 1.9;
+    max-width: 680px;
+    margin: 12px auto;
+}
+
+button {
+    background: #e879a5;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 28px;
+    margin: 18px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: .3s;
+    box-shadow: 0 5px 15px #d98ba9;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: #cf5285;
+}
+
+.card {
+    background: rgba(255,255,255,.85);
+    padding: 30px;
+    border-radius: 25px;
+    max-width: 720px;
+    width: 95%;
+    margin: 20px auto;
+    box-shadow: 0 8px 25px #d98ba955;
+}
+
+.hidden {
+    display: none;
+}
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    font-size: 25px;
+    pointer-events: none;
+    animation: float 6s linear forwards;
+    z-index: 10;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.reason {
+    background: #fff0f5;
+    padding: 17px;
+    margin: 12px;
+    border-radius: 18px;
+    font-size: 19px;
+}
+
+.big {
+    font-size: 85px;
+}
+
+footer {
+    background: #f5bcd3;
+    padding: 25px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME PAGE -->
+
+<section>
+
+    <div class="big">🥺❤️</div>
+
+    <p>A LITTLE SOMETHING FOR YOU</p>
+
+    <h1>HEY KETUUUU!</h1>
+
+    <p>
+        I know things haven't always been perfect.
+        But there is something I really want you to know.
+        Please give me a few minutes of your time.
+    </p>
+
+    <button onclick="goTo('sorry')">
+        PLEASE OPEN THIS 💌
+    </button>
+
+</section>
+
+
+<!-- SORRY LETTER -->
+
+<section id="sorry">
+
+    <h2>I'm Really Sorry, My Love 🥺</h2>
+
+    <div class="card">
+
+        <div class="big">💌</div>
+
+        <p>
+            Dear Ketuuuu,
+        </p>
+
+        <p>
+            I know sometimes I get angry with you.
+            Sometimes I react without thinking and
+            say things that might hurt you.
+        </p>
+
+        <p>
+            Maybe I don't always express myself properly,
+            and sometimes my anger takes over my feelings.
+            But that doesn't mean you deserve to be hurt.
+        </p>
+
+        <p>
+            I'm genuinely sorry for the moments when
+            my words or behaviour made you sad.
+            I never wanted to make you feel unimportant.
+        </p>
+
+        <p>
+            I know saying sorry cannot instantly fix
+            everything, but I really mean it.
+        </p>
+
+        <h2>I'M SORRY KETUUUU ❤️</h2>
+
+    </div>
+
+</section>
+
+
+<!-- WHAT I WANT YOU TO KNOW -->
+
+<section>
+
+    <h2>Something I Want You To Understand ❤️</h2>
+
+    <div class="card">
+
+        <div class="big">🫂</div>
+
+        <p>
+            Sometimes I get angry, sometimes I overthink,
+            and sometimes I don't know how to explain
+            what I am feeling.
+        </p>
+
+        <p>
+            But I don't want my anger to become
+            a reason for you to feel unloved.
+        </p>
+
+        <p>
+            I want us to understand each other,
+            listen to each other and talk instead
+            of letting little things hurt us.
+        </p>
+
+        <p>
+            Your feelings matter too, Ketuuuu.
+            I want to understand them better.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- WHY YOU ARE SPECIAL -->
+
+<section>
+
+    <h2>Do You Know How Special You Are? 🥹</h2>
+
+    <div class="card">
+
+        <div class="reason">❤️ Your smile is precious to me.</div>
+
+        <div class="reason">🫶 You make ordinary days special.</div>
+
+        <div class="reason">🥹 You have a very special place in my heart.</div>
+
+        <div class="reason">💗 Our little memories mean so much to me.</div>
+
+        <div class="reason">😘 You're my favourite person to annoy.</div>
+
+        <div class="reason">✨ I love having you in my life.</div>
+
+    </div>
+
+</section>
+
+
+<!-- HIDDEN SURPRISE -->
+
+<section>
+
+    <h2>I Have A Little Surprise 🎁</h2>
+
+    <div class="big">🎀</div>
+
+    <p>
+        There is a little message waiting for you.
+        Click below to see it.
+    </p>
+
+    <button onclick="gift()">
+        OPEN YOUR SURPRISE 💗
+    </button>
+
+    <div class="card hidden" id="giftText">
+
+        <div class="big">🧸❤️</div>
+
+        <h2>MY FAVOURITE HUMAN!</h2>
+
+        <p>
+            If I could change the moments when
+            I hurt you, I would.
+            I cannot change yesterday,
+            but I can try to make tomorrow better.
+        </p>
+
+        <p>
+            I don't expect everything to become
+            perfect immediately.
+            I just want us to keep understanding
+            and respecting each other.
+        </p>
+
+        <h2>YOU MEAN A LOT TO ME! 🥺</h2>
+
+    </div>
+
+</section>
+
+
+<!-- PROMISES -->
+
+<section>
+
+    <h2>Some Promises From Me 🫶</h2>
+
+    <div class="card">
+
+        <p>❤️ I will try to control my anger.</p>
+
+        <p>🥺 I will try to think before speaking.</p>
+
+        <p>🫂 I will listen to your feelings too.</p>
+
+        <p>💗 I will try to communicate instead of fighting.</p>
+
+        <p>✨ I will keep learning how to love you better.</p>
+
+        <p>🌷 I will never take your efforts for granted.</p>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL MESSAGE -->
+
+<section>
+
+    <div class="big">🥹💗</div>
+
+    <h1>ONE LAST THING...</h1>
+
+    <p>
+        Ketuuuu, I don't want a silly fight
+        to make us forget all the beautiful
+        moments we have shared.
+    </p>
+
+    <p>
+        I'm not perfect, and neither is anyone.
+        But I want to keep learning,
+        growing and understanding you better.
+
+
+        Yevdch bolaicha ahe ki kahi jhala tri apan dhogani ek mekanchi saath sodaichi nahi..kayem sobt rahycha chotyaa ghostivrun apla relation break krna he solution nahiye bala..bhandna jhali tr communicate karun fix karu bala
+    </p>
+
+    <button onclick="finalSurprise()">
+        ONE LAST CLICK ❤️
+    </button>
+
+    <div id="finalMessage" class="hidden">
+
+        <h2>I Really need you in my life! 🥺</h2>
+
+        <p>
+            I LOVE YOU SO MUCH.
+            <class="">
+
+        </p>
+
+        <div class="big">😘🫂❤️</div>
+
+        <h2>YOU ARE SO SPECIAL TO ME!</h2>
+
+    </div>
+
+</section>
+
+
+<footer>
+    Made with love and a little apology ❤️
+    <br><br>
+    Always your girl Vaishuu 💗
+</footer>
+
+
+<script>
+
+// Scroll function
+
+function goTo(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+
+// Gift surprise
+
+function gift() {
+
+    document.getElementById("giftText")
+    .classList.remove("hidden");
+
+    for(let i=0; i<20; i++) {
+        createHeart("💗");
+    }
+
+}
+
+
+// Final surprise
+
+function finalSurprise() {
+
+    document.getElementById("finalMessage")
+    .classList.remove("hidden");
+
+    for(let i=0; i<40; i++) {
+
+        setTimeout(() => {
+            createHeart("❤️");
+        }, i*100);
+
+    }
+
+}
+
+
+// Floating hearts
+
+function createHeart(symbol) {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML = symbol;
+
+    heart.style.left = Math.random()*100 + "vw";
+
+    heart.style.animationDuration =
+        (3 + Math.random()*4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 7000);
+
+}
+
+
+// Background animation
+
+setInterval(() => {
+    createHeart("💕");
+}, 1300);
+
+</script>
+
+</body>
+</html>
